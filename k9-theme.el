@@ -353,6 +353,9 @@
     `(diff-refine-added ((t (:background ,lime :foreground ,bg))))
     `(diff-refine-changed ((t (:background ,dark-red :foreground ,bg))))
 
+    ;; ace-window
+    `(aw-leading-char-face ((t (:foreground ,tardis))))
+
     ;; smart-mode-line
     `(sml/global ((t (:foreground ,default-text-color))))
     `(sml/vc-edited ((t (:foreground ,pink))))
