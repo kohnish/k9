@@ -212,6 +212,10 @@
     ;; eglot-mode
     `(eglot-mode-line ((t (:foreground ,snow))))
 
+    ;; agent-shell
+    `(agent-shell-thought-level ((t (:foreground ,snow))))
+    `(agent-shell-session-mode ((t (:foreground ,snow))))
+
     ;; company
     `(company-echo-common ((t (:foreground ,default-text-color))))
                                         ; `(company-preview ((t (:background ,popup-bg :foreground ,gravel))))
