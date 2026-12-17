@@ -261,6 +261,9 @@
     `(swiper-match-face-3 ((t :foreground ,bg :background ,lime :bold t)))
     `(swiper-match-face-4 ((t :foreground ,bg :background ,tardis :bold t)))
 
+    ;; xref
+    `(xref-match ((t :foreground ,blackgravel :background ,dalespale)))
+
     ;; helm
     `(helm-source-header ((t :foreground ,bg :background ,bg :height 0.1)))
     `(helm-selection ((t :foreground ,snow :background ,tardis)))
